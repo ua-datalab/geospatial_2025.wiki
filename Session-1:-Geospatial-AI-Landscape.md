@@ -53,3 +53,27 @@ https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&u
 
 ### Text Prompt Image Analysis
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course_trees.png" width=400>
+
+_The images above show a drone image of a golf course and the DeepForest pre-trained model applied to detect trees._
+
+A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). We can look at features such as crown shape and leaf architecture to help us identify a tree. For a computer, however, this is very challenging. 
+
+Traditional image analysis approaches such as looking at color values of individual pixels or grouping adjacent pixels based on similar values (i.e., objects), will both likely to fail at the task of identifying trees in high-resolution images. 
+
+Please watch these VERY useful videos to understand how Convolutional Neural Networks operate:
+
+* [What are Convolutional Neural Networks (CNNs)?](https://www.youtube.com/watch?v=QzY57FaENXg) from IBM Technology
+
+* [But what is a neural network?](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) from 3Blue1Brown
+
+* [How Convolutional Neural Networks Work](https://www.youtube.com/watch?v=FmpDIaiMIeA) from Brandon Rohrer
+
+* [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology 
+
+<br/>
+CNN models can take a few different approaches to image classification. Deepforest specifically carries out object detection. 
+<br/>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
