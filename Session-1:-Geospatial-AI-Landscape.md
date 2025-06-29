@@ -53,6 +53,11 @@ https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&u
 
 ### Text Prompt Image Analysis
 
+<img width="1006" alt="Screenshot 2025-06-29 at 1 40 35 PM" src="https://github.com/user-attachments/assets/637fc630-23bf-4004-b3a7-aec10cc6a60b" />
+
+<img width="972" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
+
+
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course_trees.png" width=400>
 
@@ -77,3 +82,10 @@ CNN models can take a few different approaches to image classification. Deepfore
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
+
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels.png" width=500>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
+
+
+<img src="https://i.imgur.com/4Q2qpMA.gif" width=400>
