@@ -18,11 +18,21 @@
 
 ### QGIS with Claude
 
-
-### Agentic Earth Engine
-### Claude Code & OpenAI Codex CLI
 <img width="458" alt="Screenshot 2025-06-29 at 1 07 40 PM" src="https://github.com/user-attachments/assets/518e12e3-a872-4601-90b5-1cb04e7a1030" />
 <img width="1009" alt="Screenshot 2025-06-29 at 1 09 30 PM" src="https://github.com/user-attachments/assets/cb30b0a4-c862-4128-9d98-10cfb6d44df5" />
+
+#### System Prompt
+Connect to qgis and help me with some geographic analysis. As we proceed, please follow my instructions precisely and do not execute any code and analysis without my express permission. I'm going to explain the task I want completed, you will NOT launch into code execution until you have reasoned through the steps required to complete the task and summarized them for me. It's important to understand before doing and keeping me in the loop before any action. When I give you permission to proceed with the code generation and execution, you will write a summary report for me that includes the final successful code. I want to keep that code for future use.
+Please ping qgis
+
+Your working directory for this project is /Users/jgillan/Documents/qgis_mcp
+
+
+### Agentic Earth Engine
+
+
+### Claude Code & OpenAI Codex CLI
+
 
 
 ## AI Image Analysis
