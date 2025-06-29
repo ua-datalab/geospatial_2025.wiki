@@ -2,11 +2,12 @@
 
 
 ## A Chatbot Interface for Geospatial Data Analysis
-
+### The English Programming Language
 
 ## Autonomous AI Agents
 ### QGIS with Claude
 ### Agentic Earth Engine
+### Claude Code & OpenAI Codex CLI
 
 
 ## AI Image Analysis
