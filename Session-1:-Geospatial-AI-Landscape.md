@@ -3,7 +3,12 @@
 
 ## A Chatbot Interface for Geospatial Data Analysis
 ### The English Programming Language
+
+<img width="434" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
+<img width="540" alt="Screenshot 2025-06-29 at 12 39 58 PM" src="https://github.com/user-attachments/assets/c21fcdf3-7430-4f44-9498-b3d94c6e7008" />
+
 ![code_writing](https://github.com/user-attachments/assets/5057a26f-1e58-453f-bdb1-f8074bebec91)
+
 
 ## Autonomous AI Agents
 
