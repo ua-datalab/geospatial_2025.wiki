@@ -18,6 +18,8 @@
 
 ### QGIS with Claude
 
+https://github.com/jjsantos01/qgis_mcp
+
 <img width="458" alt="Screenshot 2025-06-29 at 1 07 40 PM" src="https://github.com/user-attachments/assets/518e12e3-a872-4601-90b5-1cb04e7a1030" />
 <img width="1009" alt="Screenshot 2025-06-29 at 1 09 30 PM" src="https://github.com/user-attachments/assets/cb30b0a4-c862-4128-9d98-10cfb6d44df5" />
 
@@ -28,7 +30,14 @@ Please ping qgis
 Your working directory for this project is /Users/jgillan/Documents/qgis_mcp
 
 
-### Agentic Earth Engine
+### Agentic Google Earth & Earth Engine
+<img width="913" alt="Screenshot 2025-06-29 at 1 20 38 PM" src="https://github.com/user-attachments/assets/f8be8484-1f1c-4096-8d90-e4791584195b" />
+
+https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&utm_campaign=ewg-exp-25#signup
+
+
+![earth_engine_logo](https://github.com/user-attachments/assets/6b1ee172-09b3-464f-b166-e89e4f428af3)
+
 
 
 ### Claude Code & OpenAI Codex CLI
