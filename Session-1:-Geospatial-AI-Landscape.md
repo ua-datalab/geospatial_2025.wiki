@@ -88,4 +88,4 @@ CNN models can take a few different approaches to image classification. Deepfore
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
 
 
-<img src="https://i.imgur.com/4Q2qpMA.gif" width=400>
+<img src="https://i.imgur.com/4Q2qpMA.gif" width=600>
