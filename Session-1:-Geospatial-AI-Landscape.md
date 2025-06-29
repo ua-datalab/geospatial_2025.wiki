@@ -17,8 +17,12 @@
 
 
 ### QGIS with Claude
+
+
 ### Agentic Earth Engine
 ### Claude Code & OpenAI Codex CLI
+<img width="458" alt="Screenshot 2025-06-29 at 1 07 40 PM" src="https://github.com/user-attachments/assets/518e12e3-a872-4601-90b5-1cb04e7a1030" />
+<img width="1009" alt="Screenshot 2025-06-29 at 1 09 30 PM" src="https://github.com/user-attachments/assets/cb30b0a4-c862-4128-9d98-10cfb6d44df5" />
 
 
 ## AI Image Analysis
