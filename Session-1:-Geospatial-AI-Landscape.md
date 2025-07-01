@@ -1,5 +1,10 @@
 # The GeoAI Landscape - July 2025
 
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 ## AI Chatbot as an Advisor
 
@@ -12,7 +17,7 @@
     * this lowers barrier of entry for users to do custom workflows and analysis
     * this empowers analysts to do more sophisticated analysis quicker
 
-
+## AI Chatbot as an Interface for Geospatial Software Tools
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
 
