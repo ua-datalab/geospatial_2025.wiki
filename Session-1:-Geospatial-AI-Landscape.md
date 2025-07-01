@@ -7,7 +7,8 @@
 <img width="434" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
 <img width="540" alt="Screenshot 2025-06-29 at 12 39 58 PM" src="https://github.com/user-attachments/assets/c21fcdf3-7430-4f44-9498-b3d94c6e7008" />
 
-![code_writing](https://github.com/user-attachments/assets/5057a26f-1e58-453f-bdb1-f8074bebec91)
+![python_auto](https://github.com/user-attachments/assets/97df5a29-4ce6-4fbd-9bcb-b9ff0c251423)
+
 
 <img width="591" alt="Screenshot 2025-06-29 at 12 41 29 PM" src="https://github.com/user-attachments/assets/64bb3eec-939c-43f3-9c09-432c92ed1114" />
 
