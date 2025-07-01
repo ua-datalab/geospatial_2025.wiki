@@ -39,6 +39,10 @@ https://github.com/jjsantos01/qgis_mcp
 * [MCP for Geoserver](https://github.com/mahdin75/geoserver-mcp)
 * [MCP for Label Studio](https://github.com/HumanSignal/label-studio-mcp-server)
 * [MCP for Jupyter Notebook](https://github.com/jjsantos01/jupyter-notebook-mcp)
+* [OpenStreetMap Queries using ChatGPT](https://chatgpt.com/g/g-Emy7pH8oc-openstreetmap-query)
+* [Agentic Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
+
+
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
 
