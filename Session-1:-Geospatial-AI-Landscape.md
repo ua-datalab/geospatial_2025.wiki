@@ -21,12 +21,24 @@
 <br/>
 
 ## AI Chatbot as an Interface for Local Software
-
 * We are plugging ALL of our existing software into Chatbots
 * We now have an english interface to do all sorts of computing
 
-* Writes and executes code on your desktop apps like QGIS
-* MCP for PostGIS
+* [Model Context Protocol](https://github.com/modelcontextprotocol)
+
+### QGIS with Claude
+
+https://github.com/jjsantos01/qgis_mcp
+
+<img width="458" alt="Screenshot 2025-06-29 at 1 07 40 PM" src="https://github.com/user-attachments/assets/518e12e3-a872-4601-90b5-1cb04e7a1030" />
+<img width="1009" alt="Screenshot 2025-06-29 at 1 09 30 PM" src="https://github.com/user-attachments/assets/cb30b0a4-c862-4128-9d98-10cfb6d44df5" />
+
+
+
+* [MCP for Postgresql & PostGIS](https://github.com/crystaldba/postgres-mcp)
+* [MCP for Geoserver](https://github.com/mahdin75/geoserver-mcp)
+* [MCP for Label Studio](https://github.com/HumanSignal/label-studio-mcp-server)
+* [MCP for Jupyter Notebook](https://github.com/jjsantos01/jupyter-notebook-mcp)
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
 
@@ -51,18 +63,8 @@
 ![west_world](https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209)
 
 
-### QGIS with Claude
 
-https://github.com/jjsantos01/qgis_mcp
 
-<img width="458" alt="Screenshot 2025-06-29 at 1 07 40 PM" src="https://github.com/user-attachments/assets/518e12e3-a872-4601-90b5-1cb04e7a1030" />
-<img width="1009" alt="Screenshot 2025-06-29 at 1 09 30 PM" src="https://github.com/user-attachments/assets/cb30b0a4-c862-4128-9d98-10cfb6d44df5" />
-
-#### System Prompt
-Connect to qgis and help me with some geographic analysis. As we proceed, please follow my instructions precisely and do not execute any code and analysis without my express permission. I'm going to explain the task I want completed, you will NOT launch into code execution until you have reasoned through the steps required to complete the task and summarized them for me. It's important to understand before doing and keeping me in the loop before any action. When I give you permission to proceed with the code generation and execution, you will write a summary report for me that includes the final successful code. I want to keep that code for future use.
-Please ping qgis
-
-Your working directory for this project is /Users/jgillan/Documents/qgis_mcp
 
 
 ### Agentic Google Earth & Earth Engine
