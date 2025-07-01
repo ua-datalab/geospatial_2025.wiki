@@ -26,7 +26,9 @@ We ask the AI for Advice
 * They know a lot about software tools (e.g., ArgGIS Pro, QGIS) and can give you advice and tutorials to accomplish many tasks 
 
 
-### AI chatbots are getting incredibly good at writing functional computer code for geospatial data analysis in many languages like Python, R, and javascript. Users copy the code and paste into scripts to run. 
+### AI chatbots can write functional code for geospatial data analysis 
+* They can generate code in languages like Python, R, and javascript
+* Users copy the code and paste into scripts to run 
 * this lowers barrier of entry for users to do custom workflows and analysis
 * this empowers analysts to do more sophisticated analysis quicker
 * Supercharges automation 
