@@ -61,17 +61,8 @@ https://github.com/jjsantos01/qgis_mcp
 * [MCP for Geoserver](https://github.com/mahdin75/geoserver-mcp)
 * [MCP for Label Studio](https://github.com/HumanSignal/label-studio-mcp-server)
 * [MCP for Jupyter Notebook](https://github.com/jjsantos01/jupyter-notebook-mcp)
-* 
-* 
-
-
-
-
 
 <br/>
-
-
-
 <br/>
 
 
@@ -79,8 +70,7 @@ https://github.com/jjsantos01/qgis_mcp
 
 ## Autonomous AI Agents
 
-![autonomy_dial](https://github.com/user-attachments/assets/1378d27f-6336-488d-a8ed-2a23a80450f2)
-
+<img width="458" alt="autonomy_dial" src="https://github.com/user-attachments/assets/1378d27f-6336-488d-a8ed-2a23a80450f2" />
 
 ![west_world](https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209)
 
