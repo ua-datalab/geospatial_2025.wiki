@@ -32,9 +32,21 @@
 <br/>
 <br/>
 
+<img width="400" alt="Screenshot 2025-06-29 at 12 39 58 PM" src="https://github.com/user-attachments/assets/c21fcdf3-7430-4f44-9498-b3d94c6e7008" />
+
+<br/>
+
+<img src="https://github.com/user-attachments/assets/97df5a29-4ce6-4fbd-9bcb-b9ff0c251423" alt="python_auto" width="400">
+
+
 ## AI Agents  
 
-* [Model Context Protocol](https://github.com/modelcontextprotocol)
+### Model Context Protocol 
+
+[Model Context Protocol](https://github.com/modelcontextprotocol)
+
+<img width="400" alt="Screenshot 2025-06-29 at 12 41 29 PM" src="https://github.com/user-attachments/assets/64bb3eec-939c-43f3-9c09-432c92ed1114" />
+
 
 ### QGIS with Claude
 
@@ -58,15 +70,11 @@ https://github.com/jjsantos01/qgis_mcp
 
 <br/>
 
-<img width="400" alt="Screenshot 2025-06-29 at 12 39 58 PM" src="https://github.com/user-attachments/assets/c21fcdf3-7430-4f44-9498-b3d94c6e7008" />
+
 
 <br/>
 
-<img src="https://github.com/user-attachments/assets/97df5a29-4ce6-4fbd-9bcb-b9ff0c251423" alt="python_auto" width="400">
 
-<br/>
-
-<img width="591" alt="Screenshot 2025-06-29 at 12 41 29 PM" src="https://github.com/user-attachments/assets/64bb3eec-939c-43f3-9c09-432c92ed1114" />
 
 
 ## Autonomous AI Agents
