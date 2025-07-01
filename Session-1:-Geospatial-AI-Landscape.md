@@ -12,6 +12,10 @@
 <br/>
 
 ## AI Chatbot as a Geospatial Advisor
+We ask them a question and they give a response
+
+<br/>
+<br/>
 
 * AI chatbots have a lot of geographic knowledge baked into their training:
     * They know the distance between Phoenix and Tucson is ~110 miles
@@ -41,7 +45,13 @@
 
 ## AI Agents  
 
+
+
 ### Model Context Protocol 
+We ask the AI to take action on our behalf
+
+<br/>
+<br/>
 
 [Model Context Protocol](https://github.com/modelcontextprotocol)
 
@@ -65,7 +75,13 @@ https://github.com/jjsantos01/qgis_mcp
 <br/>
 <br/>
 
+### Agentic Google Earth & Earth Engine
+<img width="913" alt="Screenshot 2025-06-29 at 1 20 38 PM" src="https://github.com/user-attachments/assets/f8be8484-1f1c-4096-8d90-e4791584195b" />
 
+https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&utm_campaign=ewg-exp-25#signup
+
+
+![earth_engine_logo](https://github.com/user-attachments/assets/6b1ee172-09b3-464f-b166-e89e4f428af3)
 
 
 ## Autonomous AI Agents
@@ -79,13 +95,7 @@ https://github.com/jjsantos01/qgis_mcp
 
 
 
-### Agentic Google Earth & Earth Engine
-<img width="913" alt="Screenshot 2025-06-29 at 1 20 38 PM" src="https://github.com/user-attachments/assets/f8be8484-1f1c-4096-8d90-e4791584195b" />
 
-https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&utm_campaign=ewg-exp-25#signup
-
-
-![earth_engine_logo](https://github.com/user-attachments/assets/6b1ee172-09b3-464f-b166-e89e4f428af3)
 
 
 
