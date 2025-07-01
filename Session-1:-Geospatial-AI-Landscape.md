@@ -14,24 +14,22 @@
 ## AI Chatbot as a Geospatial Advisor
 We ask the AI for Advice
 
-
-<br/>
 <br/>
 
 ### AI chatbots have a lot of geographic knowledge baked into their training:
 
 <img width="150" alt="no_autonomy" src="https://github.com/user-attachments/assets/b37d0ef9-855d-4efd-ad26-d13778b560f7" />
 
-    * They know the distance between Phoenix and Tucson is ~110 miles
-    * They know the coordinates of Tucson (lat: 32.2226° N, lon: -110.9747° W)
-    * They know a lot about concepts in GIS, spatial data, and remote sensing and thus are a great tutor to understand most topics in geospatial  
-    * They know a lot about software tools (e.g., ArgGIS Pro, QGIS) and can give you advice and tutorials to accomplish many tasks 
+* They know the distance between Phoenix and Tucson is ~110 miles
+* They know the coordinates of Tucson (lat: 32.2226° N, lon: -110.9747° W)
+* They know a lot about concepts in GIS, spatial data, and remote sensing and thus are a great tutor to understand most topics in geospatial  
+* They know a lot about software tools (e.g., ArgGIS Pro, QGIS) and can give you advice and tutorials to accomplish many tasks 
 
 
 ### AI chatbots are getting incredibly good at writing functional computer code for geospatial data analysis in many languages like Python, R, and javascript. Users copy the code and paste into scripts to run. 
-    * this lowers barrier of entry for users to do custom workflows and analysis
-    * this empowers analysts to do more sophisticated analysis quicker
-    * Supercharges automation 
+* this lowers barrier of entry for users to do custom workflows and analysis
+* this empowers analysts to do more sophisticated analysis quicker
+* Supercharges automation 
 
 <br/>
 
@@ -47,9 +45,9 @@ We ask the AI for Advice
 
 <img width="150" alt="low_autonomy" src="https://github.com/user-attachments/assets/9ddb0d98-2aab-4d9c-862e-bc15063b5215" />
 
-    * [OpenStreetMap Queries using ChatGPT](https://chatgpt.com/g/g-Emy7pH8oc-openstreetmap-query)
-    * NotebookLM for information retrieval in documents 
-    * [Natural Language Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
+* [OpenStreetMap Queries using ChatGPT](https://chatgpt.com/g/g-Emy7pH8oc-openstreetmap-query)
+* NotebookLM for information retrieval in documents 
+* [Natural Language Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
 
 
 
