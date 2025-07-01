@@ -1,28 +1,38 @@
 # The GeoAI Landscape - July 2025
 
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+<img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
 
-## AI Chatbot as an Advisor
-
-* AI chatbots know a lot about software tools (e.g., ArgGIS Pro, QGIS) and can give you advice and tutorials to accomplish many tasks. 
-
-* They know a lot about concepts in GIS, spatial data, and remote sensing and thus are a great tutor to understand most topics in geospatial 
-    * The knowledge could be in the training or through a retrieval system 
-
-* AI chatbots (ChatGPT, Gemini, Claude, Deepseek) are getting incredibly good at writing functional computer code for geospatial data analysis in many languages like Python, R, and javascript. Users copy the code and paste into scripts to run. 
-    * this lowers barrier of entry for users to do custom workflows and analysis
-    * this empowers analysts to do more sophisticated analysis quicker
-
-<br/>
-<br/>
-
-## AI Chatbot as an Interface for Local Software
 * We are plugging ALL of our existing software into Chatbots
 * We now have an english interface to do all sorts of computing
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+## AI Chatbot as a Geospatial Advisor
+
+* AI chatbots have a lot of geographic knowledge baked into their training:
+    * They know the distance between Phoenix and Tucson is ~110 miles
+    * They know the coordinates of Tucson (lat: 32.2226° N, lon: -110.9747° W)
+    * They know a lot about concepts in GIS, spatial data, and remote sensing and thus are a great tutor to understand most topics in geospatial  
+    * They know a lot about software tools (e.g., ArgGIS Pro, QGIS) and can give you advice and tutorials to accomplish many tasks 
+
+* To expand their knowledge, AI Chatbots can be given information sources such as the internet, data APIs, and documents
+    * [OpenStreetMap Queries using ChatGPT](https://chatgpt.com/g/g-Emy7pH8oc-openstreetmap-query)
+    * NotebookLM for information retrieval in documents 
+    * [Natural Language Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
+
+* AI chatbots are getting incredibly good at writing functional computer code for geospatial data analysis in many languages like Python, R, and javascript. Users copy the code and paste into scripts to run. 
+    * this lowers barrier of entry for users to do custom workflows and analysis
+    * this empowers analysts to do more sophisticated analysis quicker
+    * Supercharges automation 
+
+<br/>
+<br/>
+
+## AI Agents  
 
 * [Model Context Protocol](https://github.com/modelcontextprotocol)
 
@@ -39,12 +49,12 @@ https://github.com/jjsantos01/qgis_mcp
 * [MCP for Geoserver](https://github.com/mahdin75/geoserver-mcp)
 * [MCP for Label Studio](https://github.com/HumanSignal/label-studio-mcp-server)
 * [MCP for Jupyter Notebook](https://github.com/jjsantos01/jupyter-notebook-mcp)
-* [OpenStreetMap Queries using ChatGPT](https://chatgpt.com/g/g-Emy7pH8oc-openstreetmap-query)
-* [Agentic Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
+* 
+* 
 
 
 
-<img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
+
 
 <br/>
 
