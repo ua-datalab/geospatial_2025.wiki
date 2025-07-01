@@ -17,7 +17,16 @@
     * this lowers barrier of entry for users to do custom workflows and analysis
     * this empowers analysts to do more sophisticated analysis quicker
 
-## AI Chatbot as an Interface for Geospatial Software Tools
+<br/>
+<br/>
+
+## AI Chatbot as an Interface for Local Software
+
+* We are plugging ALL of our existing software into Chatbots
+* We now have an english interface to do all sorts of computing
+
+* Writes and executes code on your desktop apps like QGIS
+* MCP for PostGIS
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
 
