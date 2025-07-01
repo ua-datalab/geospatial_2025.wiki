@@ -14,7 +14,6 @@
 ## AI Chatbot as a Geospatial Advisor
 We ask the AI for Advice
 
-<br/>
 
 ### AI chatbots have a lot of geographic knowledge baked into their training:
 
@@ -60,6 +59,8 @@ We ask the AI for Advice
 ## AI Agents  
 We ask the AI to take action on our behalf
 
+<img width="150" alt="medium_autonomy" src="https://github.com/user-attachments/assets/f3eaaaad-f819-4286-a6e8-49bb36dc37fb" />
+
 <br/>
 <img width="458" alt="west_world" src="https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209" />
 
@@ -103,13 +104,6 @@ https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&u
 <br/>
 
 <img width="458" alt="autonomy_dial" src="https://github.com/user-attachments/assets/1378d27f-6336-488d-a8ed-2a23a80450f2" />
-
-
-
-
-
-
-
 
 
 
