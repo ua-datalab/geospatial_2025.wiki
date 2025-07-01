@@ -13,7 +13,7 @@
 
 ## AI Chatbot as a Geospatial Advisor
 We ask the AI for Advice
-
+![no_autonomy](https://github.com/user-attachments/assets/b37d0ef9-855d-4efd-ad26-d13778b560f7)
 <br/>
 <br/>
 
