@@ -44,7 +44,7 @@ We ask the AI for Advice
 
 
 ## AI Agents  
-![west_world](https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209)
+
 
 <img width="458" alt="west_world" src="https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209" />
 
