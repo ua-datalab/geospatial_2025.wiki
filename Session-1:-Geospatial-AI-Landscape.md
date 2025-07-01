@@ -25,6 +25,7 @@ We ask the AI for Advice
 * They know a lot about concepts in GIS, spatial data, and remote sensing and thus are a great tutor to understand most topics in geospatial  
 * They know a lot about software tools (e.g., ArgGIS Pro, QGIS) and can give you advice and tutorials to accomplish many tasks 
 
+<br/>
 
 ### AI chatbots can write functional code for geospatial data analysis 
 * They can generate code in languages like Python, R, and javascript
@@ -52,7 +53,9 @@ We ask the AI for Advice
 * [Natural Language Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
 
 
-
+<br/>
+<br/>
+<br/>
 
 ## AI Agents  
 We ask the AI to take action on our behalf
