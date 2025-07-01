@@ -1,8 +1,18 @@
 # The GeoAI Landscape - July 2025
 
 
-## A Chatbot Interface for Geospatial Data Analysis
-### The English Programming Language
+## AI Chatbot as an Advisor
+
+* AI chatbots know a lot about software tools (e.g., ArgGIS Pro, QGIS) and can give you advice and tutorials to accomplish many tasks. 
+
+* They know a lot about concepts in GIS, spatial data, and remote sensing and thus are a great tutor to understand most topics in geospatial 
+    * The knowledge could be in the training or through a retrieval system 
+
+* AI chatbots (ChatGPT, Gemini, Claude, Deepseek) are getting incredibly good at writing functional computer code for geospatial data analysis in many languages like Python, R, and javascript. Users copy the code and paste into scripts to run. 
+    * this lowers barrier of entry for users to do custom workflows and analysis
+    * this empowers analysts to do more sophisticated analysis quicker
+
+
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
 
@@ -20,6 +30,9 @@
 
 
 ## Autonomous AI Agents
+
+![autonomy_dial](https://github.com/user-attachments/assets/1378d27f-6336-488d-a8ed-2a23a80450f2)
+
 
 ![west_world](https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209)
 
