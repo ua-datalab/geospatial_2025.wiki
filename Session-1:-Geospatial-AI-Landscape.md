@@ -44,21 +44,16 @@ We ask the AI for Advice
 
 
 ## AI Agents  
+We ask the AI to take action on our behalf
 
-
+<br/>
 <img width="458" alt="west_world" src="https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209" />
-
-
 
 
 <br/>
 <br/>
 
 ### Model Context Protocol 
-We ask the AI to take action on our behalf
-
-<br/>
-<br/>
 
 [Model Context Protocol](https://github.com/modelcontextprotocol)
 
