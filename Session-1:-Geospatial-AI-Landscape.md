@@ -103,15 +103,21 @@ https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&u
 <br/>
 <br/>
 
-<img width="458" alt="autonomy_dial" src="https://github.com/user-attachments/assets/1378d27f-6336-488d-a8ed-2a23a80450f2" />
-
-
-
 
 
 ### Claude Code & OpenAI Codex CLI
 
 
+<img width="150" alt="high_autonomy" src="https://github.com/user-attachments/assets/b76ff8ba-7a70-4289-b7e3-9cd717489413" />
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 ## AI Image Analysis
 
