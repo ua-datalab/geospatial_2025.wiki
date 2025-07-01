@@ -12,7 +12,7 @@
 <br/>
 
 ## AI Chatbot as a Geospatial Advisor
-We ask them a question and they give a response
+We ask the AI for Advice
 
 <br/>
 <br/>
@@ -44,8 +44,15 @@ We ask them a question and they give a response
 
 
 ## AI Agents  
+![west_world](https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209)
+
+<img width="458" alt="west_world" src="https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209" />
 
 
+
+
+<br/>
+<br/>
 
 ### Model Context Protocol 
 We ask the AI to take action on our behalf
@@ -83,12 +90,12 @@ https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&u
 
 ![earth_engine_logo](https://github.com/user-attachments/assets/6b1ee172-09b3-464f-b166-e89e4f428af3)
 
-
-## Autonomous AI Agents
+<br/>
+<br/>
 
 <img width="458" alt="autonomy_dial" src="https://github.com/user-attachments/assets/1378d27f-6336-488d-a8ed-2a23a80450f2" />
 
-![west_world](https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209)
+
 
 
 
