@@ -52,6 +52,9 @@ We ask the AI for Advice
 * [Natural Language Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
 
 
+* [Integrate AI coding into Rstudio](https://posit.co/blog/ai-assisted-ai-posit-snowflake-cortex/)
+
+
 <br/>
 <br/>
 <br/>
