@@ -26,13 +26,15 @@ Large language model (LLM) chatbots have fundamentally changed how we humans are
 Current LLMs include OpenAI's ChatGPT, Athropic's Claude, Google's Gemini, Meta's Llama, Deepseek. 
 
 <br/>
-<br/>
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
 
+<br/>
+<br/>
+<br/>
 
 ## AI Chatbot as a Geospatial Advisor
-We ask the AI for Advice
+In the simplest modality, we ask the AI questions (prompting) and receive a response
 
 
 ### AI chatbots have a lot of geographic knowledge baked into their training:
