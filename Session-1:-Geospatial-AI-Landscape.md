@@ -142,6 +142,10 @@ https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&u
 
 ![earth_engine_logo](https://github.com/user-attachments/assets/6b1ee172-09b3-464f-b166-e89e4f428af3)
 
+Google Earth Engine is a cloud-based platform that enables users to process and analyze geospatial data. It provides access to a massive collection of satellite imagery, weather data, and other geospatial datasets. Users can use Earth Engine to visualize data, create maps, and run geospatial analysis. Google handles all of the cyberinfrastructure allowing researchers to focus on their geospatial projects. It is a truly ground-breaking platform that allows planetary scale data analysis and facilitates collaboration.
+
+Earth Engine is experimenting with Coding Agents that empower you to perform all kinds of spatial analysis with English-based prompts. Go [here](https://github.com/jeffgillan/earthengine-community?tab=readme-ov-file#agentic-analysis-in-google-earth-engine) to try it for yourself. 
+
 <br/>
 <br/>
 
