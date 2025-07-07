@@ -3,9 +3,9 @@
 
 
 _**Topics**_
-* Large language Model (LLMs) 
+* Large Language Models (LLMs) 
 
-* Computer Vision Models
+* Imagery Analysis
 
 * Merging of Computer Vision and LLMs
 
@@ -19,7 +19,7 @@ _**Topics**_
 <br/>
 <br/>
 
-# LLMs
+# Topic 1. LLMs
 
 Large language model (LLM) chatbots have fundamentally changed how we humans are going to interact with computer going forward, this includes working with geospatial data. Trained on internet-scale information, they contain a vast depth and breadth of geographic knowledge. 
 
@@ -148,14 +148,6 @@ Earth Engine is experimenting with Coding Agents that empower you to perform all
 
 <br/>
 <br/>
-
-
-
-### Claude Code & OpenAI Codex CLI
-
-
-<img width="150" alt="high_autonomy" src="https://github.com/user-attachments/assets/b76ff8ba-7a70-4289-b7e3-9cd717489413" />
-
 <br/>
 <br/>
 <br/>
@@ -165,10 +157,8 @@ Earth Engine is experimenting with Coding Agents that empower you to perform all
 <br/>
 <br/>
 
-## AI Image Analysis
+# Topic 2. Image Analysis
 
-### Machine Learning Workflow
-### Can the ML Workflow be Automated?
 
 ### Foundation Models
 
@@ -179,10 +169,7 @@ Earth Engine is experimenting with Coding Agents that empower you to perform all
 <img width="972" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
 
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course_trees.png" width=400>
 
-_The images above show a drone image of a golf course and the DeepForest pre-trained model applied to detect trees._
 
 A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). We can look at features such as crown shape and leaf architecture to help us identify a tree. For a computer, however, this is very challenging. 
 
@@ -199,7 +186,6 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 * [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology 
 
 <br/>
-CNN models can take a few different approaches to image classification. Deepforest specifically carries out object detection. 
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
@@ -209,4 +195,11 @@ CNN models can take a few different approaches to image classification. Deepfore
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
 
 
+
+
+# Topic 3. Merging of Computer Vision and LLMs
+
 <img src="https://i.imgur.com/4Q2qpMA.gif" width=600>
+
+
+<img width="150" alt="high_autonomy" src="https://github.com/user-attachments/assets/b76ff8ba-7a70-4289-b7e3-9cd717489413" />
