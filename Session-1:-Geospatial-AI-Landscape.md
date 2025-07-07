@@ -159,17 +159,7 @@ Earth Engine is experimenting with Coding Agents that empower you to perform all
 
 # Topic 2. Image Analysis
 
-
-### Foundation Models
-
-### Text Prompt Image Analysis
-
 <img width="1006" alt="Screenshot 2025-06-29 at 1 40 35 PM" src="https://github.com/user-attachments/assets/637fc630-23bf-4004-b3a7-aec10cc6a60b" />
-
-<img width="972" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
-
-
-
 
 A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). We can look at features such as crown shape and leaf architecture to help us identify a tree. For a computer, however, this is very challenging. 
 
@@ -183,7 +173,16 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 * [How Convolutional Neural Networks Work](https://www.youtube.com/watch?v=FmpDIaiMIeA) from Brandon Rohrer
 
-* [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology 
+* [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology
+
+
+
+<img width="972" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
+
+
+
+
+ 
 
 <br/>
 <br/>
@@ -195,9 +194,14 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
 
 
+### Foundation Models
 
 
 # Topic 3. Merging of Computer Vision and LLMs
+
+### Text Prompt Image Analysis
+
+Geonadir
 
 <img src="https://i.imgur.com/4Q2qpMA.gif" width=600>
 
