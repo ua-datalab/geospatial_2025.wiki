@@ -91,6 +91,7 @@ This is where LLMs start to feel more autonomous. We ask the AI to accomplish a 
 <img width="150" alt="medium_autonomy" src="https://github.com/user-attachments/assets/f3eaaaad-f819-4286-a6e8-49bb36dc37fb" />
 
 <br/>
+
 <img width="458" alt="west_world" src="https://github.com/user-attachments/assets/bc99a647-aefa-47b9-826e-244d75b41209" />
 
 
@@ -99,14 +100,19 @@ This is where LLMs start to feel more autonomous. We ask the AI to accomplish a 
 
 ### Model Context Protocol 
 
-[Model Context Protocol](https://github.com/modelcontextprotocol)(MCP) is an open protocol that enables integration between LLMs and external software tool. 
+[Model Context Protocol](https://github.com/modelcontextprotocol) (MCP) is an open protocol that enables integration between LLMs and external software tool. 
+
+<br/>
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 41 29 PM" src="https://github.com/user-attachments/assets/64bb3eec-939c-43f3-9c09-432c92ed1114" />
 
+<br/>
+<br/>
+
 
 ### QGIS with Claude
+A great example of a geospatial MCP is connecting QGIS with Anthropic's Claude LLM. Once the [MCP is set up](https://github.com/jjsantos01/qgis_mcp) on your local computer, you can simply chat with Claude to accomplish all kinds of tasks within QGIS. 
 
-https://github.com/jjsantos01/qgis_mcp
 
 <img width="458" alt="Screenshot 2025-06-29 at 1 07 40 PM" src="https://github.com/user-attachments/assets/518e12e3-a872-4601-90b5-1cb04e7a1030" />
 <img width="1009" alt="Screenshot 2025-06-29 at 1 09 30 PM" src="https://github.com/user-attachments/assets/cb30b0a4-c862-4128-9d98-10cfb6d44df5" />
