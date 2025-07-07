@@ -34,12 +34,12 @@ Current LLMs include OpenAI's ChatGPT, Athropic's Claude, Google's Gemini, Meta'
 <br/>
 
 ## AI Chatbot as a Geospatial Advisor
-In the simplest modality, we ask the AI questions (prompting) and receive a response
-
-
-### AI chatbots have a lot of geographic knowledge baked into their training:
+In the simplest modality, we ask the AI questions (prompting) and receive a response. AI chatbots have a lot of geographic knowledge baked into their training
 
 <img width="150" alt="no_autonomy" src="https://github.com/user-attachments/assets/b37d0ef9-855d-4efd-ad26-d13778b560f7" />
+
+<br/>
+<br/>
 
 * They know the distance between Phoenix and Tucson is ~110 miles
 * They know the coordinates of Tucson (lat: 32.2226° N, lon: -110.9747° W)
