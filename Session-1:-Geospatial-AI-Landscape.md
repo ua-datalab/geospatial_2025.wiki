@@ -118,6 +118,8 @@ A great example of a geospatial MCP is connecting QGIS with Anthropic's Claude L
 
 <img width="1009" alt="Screenshot 2025-06-29 at 1 09 30 PM" src="https://github.com/user-attachments/assets/cb30b0a4-c862-4128-9d98-10cfb6d44df5" />
 
+<br/>
+<br/>
 
 ### Additional MPCs of Interest
 * [MCP for Postgresql & PostGIS](https://github.com/crystaldba/postgres-mcp)
@@ -127,12 +129,16 @@ A great example of a geospatial MCP is connecting QGIS with Anthropic's Claude L
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 ### Agentic Google Earth & Earth Engine
-<img width="913" alt="Screenshot 2025-06-29 at 1 20 38 PM" src="https://github.com/user-attachments/assets/f8be8484-1f1c-4096-8d90-e4791584195b" />
+<img width="600" alt="Screenshot 2025-06-29 at 1 20 38 PM" src="https://github.com/user-attachments/assets/f8be8484-1f1c-4096-8d90-e4791584195b" />
 
 https://www.google.com/earth/about/gemini/?utm_source=blog&utm_medium=research&utm_campaign=ewg-exp-25#signup
 
+<br/>
+<br/>
 
 ![earth_engine_logo](https://github.com/user-attachments/assets/6b1ee172-09b3-464f-b166-e89e4f428af3)
 
