@@ -82,9 +82,11 @@ To expand their knowledge, AI Chatbots can be given information sources such as 
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
 
 ## AI Agents  
-We ask the AI to take action on our behalf
+This is where LLMs start to feel more autonomous. We ask the AI to accomplish a specific goal and let it figure out how. This could include executing analysis on our local computer or in the cloud. 
 
 <img width="150" alt="medium_autonomy" src="https://github.com/user-attachments/assets/f3eaaaad-f819-4286-a6e8-49bb36dc37fb" />
 
@@ -97,7 +99,7 @@ We ask the AI to take action on our behalf
 
 ### Model Context Protocol 
 
-[Model Context Protocol](https://github.com/modelcontextprotocol)
+[Model Context Protocol](https://github.com/modelcontextprotocol)(MCP) is an open protocol that enables integration between LLMs and external software tool. 
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 41 29 PM" src="https://github.com/user-attachments/assets/64bb3eec-939c-43f3-9c09-432c92ed1114" />
 
