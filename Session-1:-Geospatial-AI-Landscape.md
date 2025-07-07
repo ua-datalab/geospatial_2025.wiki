@@ -1,6 +1,21 @@
 # The GeoAI Landscape - July 2025
+**Artificial Intelligence is reshaping our interaction with geographic data.** This workshop session aims to give a broad overview of recent developments in GeoAI.
+
+
+Topics
+* Large language Model (LLM) chatbots have fundamentally changed how we humans are going to interact with computer going forward, this includes working with geospatial data. 
+
+* Computer Vision Models
+
+* 
+
+
+
 
 <img width="400" alt="Screenshot 2025-06-29 at 12 37 45 PM" src="https://github.com/user-attachments/assets/8d502d59-045d-4db0-8406-510b41e741a0" />
+
+
+
 
 * We are plugging ALL of our existing software into Chatbots
 * We now have an english interface to do all sorts of computing
