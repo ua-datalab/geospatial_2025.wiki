@@ -196,9 +196,18 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <br/>
 
 
-<a href="https://www.youtube.com/watch?v=n8oDldsIjlM">
-  <img width="981" alt="waldo_drone" src="https://github.com/user-attachments/assets/d6486c03-d299-4c42-8cbf-42fc109f63a9" />
+<a href="https://www.youtube.com/watch?v=1y5y9yklj2U">
+  <img width="700" alt="waldo_drone" src="https://github.com/user-attachments/assets/5b30aeab-19ad-426d-afd5-cbd76a075a34" />
 </a>
+
+
+
+<a href="https://www.youtube.com/watch?v=n8oDldsIjlM">
+  <img width="700" alt="waldo_drone" src="https://github.com/user-attachments/assets/d6486c03-d299-4c42-8cbf-42fc109f63a9" />
+</a>
+
+
+
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels.png" width=500>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
