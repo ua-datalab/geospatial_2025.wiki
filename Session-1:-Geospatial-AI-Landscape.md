@@ -97,6 +97,8 @@ This is where LLMs start to feel more autonomous. We ask the AI to accomplish a 
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 ### Model Context Protocol 
 
@@ -108,17 +110,16 @@ This is where LLMs start to feel more autonomous. We ask the AI to accomplish a 
 
 <br/>
 <br/>
-
+<br/>
+<br/>
 
 ### QGIS with Claude
 A great example of a geospatial MCP is connecting QGIS with Anthropic's Claude LLM. Once the [MCP is set up](https://github.com/jjsantos01/qgis_mcp) on your local computer, you can simply chat with Claude to accomplish all kinds of tasks within QGIS. 
 
-
-<img width="458" alt="Screenshot 2025-06-29 at 1 07 40 PM" src="https://github.com/user-attachments/assets/518e12e3-a872-4601-90b5-1cb04e7a1030" />
 <img width="1009" alt="Screenshot 2025-06-29 at 1 09 30 PM" src="https://github.com/user-attachments/assets/cb30b0a4-c862-4128-9d98-10cfb6d44df5" />
 
 
-
+### Additional MPCs of Interest
 * [MCP for Postgresql & PostGIS](https://github.com/crystaldba/postgres-mcp)
 * [MCP for Geoserver](https://github.com/mahdin75/geoserver-mcp)
 * [MCP for Label Studio](https://github.com/HumanSignal/label-studio-mcp-server)
