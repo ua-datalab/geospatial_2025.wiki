@@ -12,8 +12,6 @@ _**Topics**_
 * What's Next?
 
 
-* We are plugging ALL of our existing software into Chatbots
-* We now have an english interface to do all sorts of computing
 
 <br/>
 <br/>
