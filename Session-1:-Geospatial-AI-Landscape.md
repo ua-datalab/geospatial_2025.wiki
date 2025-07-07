@@ -73,7 +73,7 @@ To expand their knowledge, AI Chatbots can be given information sources such as 
 <img width="150" alt="low_autonomy" src="https://github.com/user-attachments/assets/9ddb0d98-2aab-4d9c-862e-bc15063b5215" />
 
 * [OpenStreetMap Queries using ChatGPT](https://chatgpt.com/g/g-Emy7pH8oc-openstreetmap-query)
-* NotebookLM for information retrieval in documents 
+* [NotebookLM](https://notebooklm.google.com/) for information retrieval in documents 
 * [Natural Language Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
 
 * [Integrate AI coding into Rstudio](https://posit.co/blog/ai-assisted-ai-posit-snowflake-cortex/)
