@@ -161,6 +161,14 @@ Earth Engine is experimenting with Coding Agents that empower you to perform all
 
 <img width="1006" alt="Screenshot 2025-06-29 at 1 40 35 PM" src="https://github.com/user-attachments/assets/637fc630-23bf-4004-b3a7-aec10cc6a60b" />
 
+<br/>
+<br/>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
+
+<br/>
+<br/>
+
 A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). We can look at features such as crown shape and leaf architecture to help us identify a tree. For a computer, however, this is very challenging. 
 
 Traditional image analysis approaches such as looking at color values of individual pixels or grouping adjacent pixels based on similar values (i.e., objects), will both likely to fail at the task of identifying trees in high-resolution images. 
@@ -187,7 +195,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <br/>
 <br/>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
+
 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels.png" width=500>
