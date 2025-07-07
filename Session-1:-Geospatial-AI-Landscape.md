@@ -34,7 +34,7 @@ Current LLMs include OpenAI's ChatGPT, Athropic's Claude, Google's Gemini, Meta'
 <br/>
 
 ## AI Chatbot as a Geospatial Advisor
-In the simplest modality, we ask the AI questions (prompting) and receive a response. AI chatbots have a lot of geographic knowledge baked into their training
+In the simplest modality, we ask the AI questions (prompting) and receive a response. AI chatbots have a lot of geographic knowledge baked into their training.
 
 <img width="150" alt="no_autonomy" src="https://github.com/user-attachments/assets/b37d0ef9-855d-4efd-ad26-d13778b560f7" />
 
@@ -51,8 +51,8 @@ In the simplest modality, we ask the AI questions (prompting) and receive a resp
 ### AI chatbots can write functional code for geospatial data analysis 
 * They can generate code in languages like Python, R, and javascript
 * Users copy the code and paste into scripts to run 
-* this lowers barrier of entry for users to do custom workflows and analysis
-* this empowers analysts to do more sophisticated analysis quicker
+* Lowers barrier of entry for users to do custom workflows and analysis
+* Empowers analysts to do more sophisticated analysis quicker
 * Supercharges automation 
 
 <br/>
@@ -64,15 +64,17 @@ In the simplest modality, we ask the AI questions (prompting) and receive a resp
 <img src="https://github.com/user-attachments/assets/97df5a29-4ce6-4fbd-9bcb-b9ff0c251423" alt="python_auto" width="400">
 
 <br/>
+<br/>
 
-### To expand their knowledge, AI Chatbots can be given information sources such as the internet, data APIs, and documents
+### Information Retrieval
+
+To expand their knowledge, AI Chatbots can be given information sources such as the internet, data APIs, and documents.
 
 <img width="150" alt="low_autonomy" src="https://github.com/user-attachments/assets/9ddb0d98-2aab-4d9c-862e-bc15063b5215" />
 
 * [OpenStreetMap Queries using ChatGPT](https://chatgpt.com/g/g-Emy7pH8oc-openstreetmap-query)
 * NotebookLM for information retrieval in documents 
 * [Natural Language Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
-
 
 * [Integrate AI coding into Rstudio](https://posit.co/blog/ai-assisted-ai-posit-snowflake-cortex/)
 
