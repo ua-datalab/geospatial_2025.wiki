@@ -184,14 +184,17 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 * [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology
 
 
+<br/>
+<br/>
+<br/>
+<br/>
 
-<img width="972" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
+<img width="750" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
 
 
 
-
- 
-
+<br/>
+<br/>
 <br/>
 <br/>
 
@@ -200,20 +203,66 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
   <img width="700" alt="waldo_drone" src="https://github.com/user-attachments/assets/5b30aeab-19ad-426d-afd5-cbd76a075a34" />
 </a>
 
-
+<br/>
+<br/>
+<br/>
+<br/>
 
 <a href="https://www.youtube.com/watch?v=n8oDldsIjlM">
   <img width="700" alt="waldo_drone" src="https://github.com/user-attachments/assets/d6486c03-d299-4c42-8cbf-42fc109f63a9" />
 </a>
 
 
+<br/>
+<br/>
+<br/>
+<br/>
+### Foundational Datasets
+
+#### COCO Dataset 
+* 330k images (majority are labeled)
+* 1.5 million object instances
+80 object categores
+
+#### ImageNet
+14 million images
+21,841 classes
+
+#### Segment Anything SA-1B
+11 million images
+1.1 billion segmentation masks
 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels.png" width=500>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
 
 
-### Foundation Models
+### Remote Sensing Foundation Models
+
+Huge datasets and pretrained models that are meant to make it easier/faster to do specific tasks with few labels. 
+
+
+[SatlasPretrain Models](https://github.com/allenai/satlaspretrain_models) 
+* Foundation models from Sentinel2, Landsat 8/9, and NAIP imagery
+* Transformer and CNN backbones
+* 307M labels
+
+<br/>
+<br/>
+
+
+[Clay](https://clay-foundation.github.io/model/index.html#)
+
+
+
+
+IBMs [TerraMind](https://github.com/IBM/terramind)
+
+
+
+
+<br/>
+<br/>
 
 
 # Topic 3. Merging of Computer Vision and LLMs
