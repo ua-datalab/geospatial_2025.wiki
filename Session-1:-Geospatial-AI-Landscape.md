@@ -282,13 +282,25 @@ IBMs [TerraMind](https://github.com/IBM/terramind)
 
 # Topic 3. Merging of Computer Vision and LLMs
 
-### Text Prompt Image Analysis
+## Text Prompt Image Analysis
+
+[Grounding Dino](https://huggingface.co/docs/transformers/en/model_doc/grounding-dino)
+
+
+
+
 
 ### Geonadir
 
 ![geonadir_logo](https://github.com/user-attachments/assets/b6b5c9f4-25ef-461d-897e-4ab11c702c0f)
 
+Geonadir has an implementation of Segment Anything + Ground Dino
+
 <img width="750" alt="geonadir_dino" src="https://github.com/user-attachments/assets/20853484-ea93-485a-87cd-d3c27548bc20" />
+
+
+### SamGeo
+The python library [SamGeo](https://samgeo.gishub.org/examples/swimming_pools/) has an implementation of segment anything + Grounding Dino 
 
 <img src="https://i.imgur.com/4Q2qpMA.gif" width=600>
 
