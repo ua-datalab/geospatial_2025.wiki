@@ -204,6 +204,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 ![cnn_net](https://github.com/user-attachments/assets/ea84033d-4c3f-4b00-b257-6426b03542ec)
 
 <img width="555" alt="conv_filter" src="https://github.com/user-attachments/assets/a3fef057-ca97-46b5-845e-b7376e431f19" />
+
 ![convolving](https://github.com/user-attachments/assets/b2686a81-32b6-449c-af95-936458f9e6a6)
 
 
