@@ -154,6 +154,7 @@ Earth Engine is experimenting with Coding Agents that empower you to perform all
 
 <img width="700" alt="mundi" src="https://github.com/user-attachments/assets/a690f70b-a62c-417d-9085-f6bb117db9d0" />
 
+https://app.mundi.ai/
 
 <br/>
 <br/>
@@ -248,7 +249,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 ### Remote Sensing Foundation Models
 
-Huge datasets and pretrained models that are meant to make it easier/faster to do specific tasks with few labels. 
+Huge datasets and pretrained models that are meant to make it easier/faster to do specific downstream tasks with few labels. 
 
 
 [SatlasPretrain Models](https://github.com/allenai/satlaspretrain_models) 
@@ -278,7 +279,9 @@ IBMs [TerraMind](https://github.com/IBM/terramind)
 
 ### Text Prompt Image Analysis
 
-Geonadir
+### Geonadir
+
+<img width="750" alt="geonadir_dino" src="https://github.com/user-attachments/assets/20853484-ea93-485a-87cd-d3c27548bc20" />
 
 <img src="https://i.imgur.com/4Q2qpMA.gif" width=600>
 
