@@ -227,7 +227,8 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <br/>
 <br/>
 <br/>
-### Foundational Datasets
+
+### Foundational Datasets (non-Earth Observation)
 
 #### COCO Dataset 
 * 330k images (majority are labeled)
@@ -246,8 +247,12 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels.png" width=500>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
 
+<br/>
+<br/>
+<br/>
 
-### Remote Sensing Foundation Models
+
+### Earth Observation Foundation Models
 
 Huge datasets and pretrained models that are meant to make it easier/faster to do specific downstream tasks with few labels. 
 
