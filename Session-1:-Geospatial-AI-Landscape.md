@@ -146,6 +146,15 @@ Google Earth Engine is a cloud-based platform that enables users to process and 
 
 Earth Engine is experimenting with Coding Agents that empower you to perform all kinds of spatial analysis with English-based prompts. Go [here](https://github.com/jeffgillan/earthengine-community?tab=readme-ov-file#agentic-analysis-in-google-earth-engine) to try it for yourself. 
 
+
+<br/>
+<br/>
+
+### Mundi - AI First GIS
+
+<img width="700" alt="mundi" src="https://github.com/user-attachments/assets/a690f70b-a62c-417d-9085-f6bb117db9d0" />
+
+
 <br/>
 <br/>
 <br/>
@@ -189,7 +198,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <br/>
 <br/>
 
-<img width="750" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
+<img width="600" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
 
 
 
