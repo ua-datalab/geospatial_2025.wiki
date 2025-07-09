@@ -197,9 +197,9 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 * [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology
 
-<img width="668" alt="cnn_features1" src="https://github.com/user-attachments/assets/c6a86ecf-f290-4c37-a8e5-83dcd851bfce" />
+<img width="500" alt="cnn_features1" src="https://github.com/user-attachments/assets/c6a86ecf-f290-4c37-a8e5-83dcd851bfce" />
 
-<img width="960" alt="cnn_features2" src="https://github.com/user-attachments/assets/05465649-3d5c-4bc0-b02d-a29d250c8275" />
+<img width="600" alt="cnn_features2" src="https://github.com/user-attachments/assets/05465649-3d5c-4bc0-b02d-a29d250c8275" />
 
 ![cnn_net](https://github.com/user-attachments/assets/ea84033d-4c3f-4b00-b257-6426b03542ec)
 
