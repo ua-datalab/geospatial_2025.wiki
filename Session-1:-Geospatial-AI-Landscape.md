@@ -181,6 +181,7 @@ https://app.mundi.ai/
 
 ![cnn](https://github.com/user-attachments/assets/225e4863-cf83-4338-aa3e-cd0f57a7bf53)
 
+## Convolutional Neural Networks
 
 
 A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). We can look at features such as crown shape and leaf architecture to help us identify a tree. For a computer, however, this is very challenging. 
@@ -212,6 +213,16 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <br/>
 <br/>
 <br/>
+
+## Vision Transformer
+
+https://www.youtube.com/shorts/qPUYBX0C6ic
+
+<br/>
+<br/>
+<br/>
+<br/>
+
 
 <img width="600" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
 
