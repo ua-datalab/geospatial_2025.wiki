@@ -286,6 +286,8 @@ IBMs [TerraMind](https://github.com/IBM/terramind)
 
 ### Geonadir
 
+![geonadir_logo](https://github.com/user-attachments/assets/b6b5c9f4-25ef-461d-897e-4ab11c702c0f)
+
 <img width="750" alt="geonadir_dino" src="https://github.com/user-attachments/assets/20853484-ea93-485a-87cd-d3c27548bc20" />
 
 <img src="https://i.imgur.com/4Q2qpMA.gif" width=600>
