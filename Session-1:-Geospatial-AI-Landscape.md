@@ -223,10 +223,15 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 </a>
 
 
+<img width="800" alt="ml_workflow" src="https://github.com/user-attachments/assets/aadf509d-5a55-4f6b-b17e-90c874af3f0d" />
+
+
 <br/>
 <br/>
 <br/>
 <br/>
+
+
 
 ### Foundational Datasets (non-Earth Observation)
 
