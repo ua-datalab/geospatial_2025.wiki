@@ -331,6 +331,58 @@ Machine learning models are often compared to LEGO because they are built from m
 <br/>
 <br/>
 
+## Foundational Datasets (non-Earth Observation)
+
+#### COCO Dataset 
+* 330k images (majority are labeled)
+* 1.5 million object instances
+80 object categores
+
+#### ImageNet
+14 million images
+21,841 classes
+
+#### Segment Anything SA-1B
+11 million images
+1.1 billion segmentation masks
+
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels.png" width=500>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
+
+<br/>
+<br/>
+<br/>
+
+
+### Earth Observation Foundation Models
+
+Huge datasets and pretrained models that are meant to make it easier/faster to do specific downstream tasks with few labels. 
+
+
+[SatlasPretrain Models](https://github.com/allenai/satlaspretrain_models) 
+* Foundation models from Sentinel2, Landsat 8/9, and NAIP imagery
+* Transformer and CNN backbones
+* 307M labels
+* You can add a variety of different prediction heads for several tasks
+
+<br/>
+
+
+[Clay](https://clay-foundation.github.io/model/index.html#)
+
+<br/>
+
+IBMs [TerraMind](https://github.com/IBM/terramind)
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+
 ## General Machine Learning Workflow
 
 <br/>
@@ -380,49 +432,6 @@ Fine-tuning is the process of taking a pretrained model and continuing its train
 
 
 
-## Foundational Datasets (non-Earth Observation)
-
-#### COCO Dataset 
-* 330k images (majority are labeled)
-* 1.5 million object instances
-80 object categores
-
-#### ImageNet
-14 million images
-21,841 classes
-
-#### Segment Anything SA-1B
-11 million images
-1.1 billion segmentation masks
-
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels.png" width=500>
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=500>
-
-<br/>
-<br/>
-<br/>
-
-
-### Earth Observation Foundation Models
-
-Huge datasets and pretrained models that are meant to make it easier/faster to do specific downstream tasks with few labels. 
-
-
-[SatlasPretrain Models](https://github.com/allenai/satlaspretrain_models) 
-* Foundation models from Sentinel2, Landsat 8/9, and NAIP imagery
-* Transformer and CNN backbones
-* 307M labels
-* You can add a variety of different prediction heads for several tasks
-
-<br/>
-
-
-[Clay](https://clay-foundation.github.io/model/index.html#)
-
-<br/>
-
-IBMs [TerraMind](https://github.com/IBM/terramind)
 
 
 
