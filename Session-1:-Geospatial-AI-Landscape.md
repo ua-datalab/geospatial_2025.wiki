@@ -450,17 +450,18 @@ Fine-tuning is the process of taking a pretrained model and continuing its train
 
 ## Text Prompt Image Analysis
 
-[Grounding Dino](https://huggingface.co/docs/transformers/en/model_doc/grounding-dino)
+[Grounding Dino]
 
 
 
 
 
 ### Geonadir
+<img width="800" alt="geonadir_logo" src="https://github.com/user-attachments/assets/b6b5c9f4-25ef-461d-897e-4ab11c702c0f" />
 
-![geonadir_logo](https://github.com/user-attachments/assets/b6b5c9f4-25ef-461d-897e-4ab11c702c0f)
 
-Geonadir has an implementation of Segment Anything + Ground Dino
+
+Geonadir has an implementation of Segment Anything + [Ground Dino](https://huggingface.co/docs/transformers/en/model_doc/grounding-dino)
 
 <img width="750" alt="geonadir_dino" src="https://github.com/user-attachments/assets/20853484-ea93-485a-87cd-d3c27548bc20" />
 
