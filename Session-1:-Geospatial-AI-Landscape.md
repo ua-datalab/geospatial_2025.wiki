@@ -333,12 +333,22 @@ Machine learning models are often compared to LEGO because they are built from m
 
 ## General Machine Learning Workflow
 
+<br/>
+<br/>
+
 <img width="800" alt="ml_workflow" src="https://github.com/user-attachments/assets/aadf509d-5a55-4f6b-b17e-90c874af3f0d" />
 
-
+<br/>
+<br/>
 
 ### Pretrained Models
 A pretrained vision model is a neural network that has already been trained on a large image dataset and can be reused or fine-tuned for new computer vision tasks.
+
+<br/>
+<br/>
+### Zero-Shot Prediction
+Zero-shot prediction is the ability of a model to make accurate predictions on tasks or data it has never seen during training, using knowledge learned from other tasks.
+
 
 ### Fine-tuning
 Fine-tuning is the process of taking a pretrained model and continuing its training on a new, typically smaller dataset to adapt it to a specific task.
