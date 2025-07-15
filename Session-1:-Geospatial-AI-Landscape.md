@@ -313,6 +313,9 @@ Most all of the tools for machine learning are open and free to use.
 
 <img width="600" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
 
+<br/>
+<br/>
+
 ## General Machine Learning Workflow
 
 <img width="800" alt="ml_workflow" src="https://github.com/user-attachments/assets/aadf509d-5a55-4f6b-b17e-90c874af3f0d" />
@@ -320,9 +323,11 @@ Most all of the tools for machine learning are open and free to use.
 
 
 ### Pretrained Models
-
+A pretrained vision model is a neural network that has already been trained on a large image dataset and can be reused or fine-tuned for new computer vision tasks.
 
 ### Fine-tuning
+Fine-tuning is the process of taking a pretrained model and continuing its training on a new, typically smaller dataset to adapt it to a specific task.
+
 
 Machine learning models are often compared to LEGO because they are built from modular components that can be assembled and customized for different tasks. Just like LEGO bricks can be stacked in countless ways to build anything from a car to a castle, machine learning models are made up of interchangeable parts—such as layers, blocks, and modules—that can be combined to create architectures for classification, detection, segmentation, and more. The foundation or "base" model, like a LEGO platform, provides a solid starting point, and specialized parts like prediction heads can be attached to serve specific functions. This modularity makes it easy to reuse pre-trained models and adapt them to new problems by simply swapping or fine-tuning certain pieces, rather than building from scratch each time.
 
