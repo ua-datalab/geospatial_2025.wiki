@@ -379,7 +379,7 @@ Huge datasets and pretrained models that are meant to make it easier/faster to d
 
 <br/>
 
-IBMs [TerraMind](https://github.com/IBM/terramind)
+
 
 <br/>
 <br/>
@@ -434,6 +434,8 @@ Fine-tuning is the process of taking a pretrained model and continuing its train
 
 ## OpenAIs o3
 
+## TerraMind 1.0
+IBMs [TerraMind](https://github.com/IBM/terramind)
 
 ## Geonadir
 
