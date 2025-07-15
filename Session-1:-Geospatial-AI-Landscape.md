@@ -198,13 +198,14 @@ https://app.mundi.ai/
 <br/>
 <br/>
 
+## Image Analysis Tasks
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
 
 <br/>
 <br/>
 
-![cnn](https://github.com/user-attachments/assets/225e4863-cf83-4338-aa3e-cd0f57a7bf53)
+
 
 ## Convolutional Neural Networks
 
@@ -222,6 +223,19 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 * [How Convolutional Neural Networks Work](https://www.youtube.com/watch?v=FmpDIaiMIeA) from Brandon Rohrer
 
 * [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+![cnn](https://github.com/user-attachments/assets/225e4863-cf83-4338-aa3e-cd0f57a7bf53)
+
+
 
 <img width="500" alt="cnn_features1" src="https://github.com/user-attachments/assets/c6a86ecf-f290-4c37-a8e5-83dcd851bfce" />
 
