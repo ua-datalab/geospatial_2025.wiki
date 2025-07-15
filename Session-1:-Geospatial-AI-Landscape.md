@@ -311,7 +311,7 @@ Vision Transformers (ViTs) are another type of machine learning model used to un
 <img width="600" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
 
 
-<img width="700"  alt="backbone_neck_head" src="https://github.com/user-attachments/assets/008bc93f-6823-469e-ad69-e79baab3a047" />
+<img width="600"  alt="backbone_neck_head" src="https://github.com/user-attachments/assets/008bc93f-6823-469e-ad69-e79baab3a047" />
 
 
 
