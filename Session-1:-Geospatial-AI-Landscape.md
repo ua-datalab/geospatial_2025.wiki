@@ -284,10 +284,7 @@ Great Videos for Learning CNNs:
 <br/>
 <br/>
 
-<br/>
-<br/>
-<br/>
-<br/>
+
 
 ## Vision Transformer (ViT)
 
