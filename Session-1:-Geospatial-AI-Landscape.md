@@ -315,6 +315,21 @@ Most all of the tools for machine learning are open and free to use.
 
 <br/>
 <br/>
+<br/>
+<br/>
+
+Machine learning models are often compared to LEGO because they are built from modular components that can be assembled and customized for different tasks. Just like LEGO bricks can be stacked in countless ways to build anything from a car to a castle, machine learning models are made up of interchangeable parts—such as layers, blocks, and modules—that can be combined to create architectures for classification, detection, segmentation, and more. The foundation or "base" model, like a LEGO platform, provides a solid starting point, and specialized parts like prediction heads can be attached to serve specific functions. This modularity makes it easy to reuse pre-trained models and adapt them to new problems by simply swapping or fine-tuning certain pieces, rather than building from scratch each time.
+
+<br/>
+<br/>
+
+<img width="500"  alt="backbone_neck_head" src="https://github.com/user-attachments/assets/008bc93f-6823-469e-ad69-e79baab3a047" />
+
+
+<br/>
+<br/>
+<br/>
+<br/>
 
 ## General Machine Learning Workflow
 
@@ -329,12 +344,7 @@ A pretrained vision model is a neural network that has already been trained on a
 Fine-tuning is the process of taking a pretrained model and continuing its training on a new, typically smaller dataset to adapt it to a specific task.
 
 
-Machine learning models are often compared to LEGO because they are built from modular components that can be assembled and customized for different tasks. Just like LEGO bricks can be stacked in countless ways to build anything from a car to a castle, machine learning models are made up of interchangeable parts—such as layers, blocks, and modules—that can be combined to create architectures for classification, detection, segmentation, and more. The foundation or "base" model, like a LEGO platform, provides a solid starting point, and specialized parts like prediction heads can be attached to serve specific functions. This modularity makes it easy to reuse pre-trained models and adapt them to new problems by simply swapping or fine-tuning certain pieces, rather than building from scratch each time.
 
-<br/>
-<br/>
-
-<img width="600"  alt="backbone_neck_head" src="https://github.com/user-attachments/assets/008bc93f-6823-469e-ad69-e79baab3a047" />
 
 
 
