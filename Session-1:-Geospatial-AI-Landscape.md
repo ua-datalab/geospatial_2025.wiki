@@ -305,7 +305,9 @@ Vision Transformers (ViTs) are another type of machine learning model used to un
 <br/>
 
 
-## The Open ML Ecosystem
+## The Open Machine Learning Ecosystem
+
+Most all of the tools for machine learning are open and free to use. 
 
 
 
