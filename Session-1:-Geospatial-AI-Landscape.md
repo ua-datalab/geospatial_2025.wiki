@@ -199,20 +199,28 @@ https://app.mundi.ai/
 <br/>
 
 ## Image Analysis Tasks
+<br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
 
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+## Convolutional Neural Networks (CNNs)
 
 
+A convolutional neural network (CNN) is a type of machine learning model that can be trained to recognize patterns in imagery that is somewhat analogous to how humans understand images. They work by scanning an image in small sections and looking for simple visual features like edges, corners, or colors. As the model processes more layers, it combines these simple features to detect more complex shapes, like eyes, wheels, or entire objects. This layered approach helps the network understand what is in the image without being told exactly what to look for. Over time, the CNN learns which features are most useful for identifying different objects, allowing it to make accurate predictions from raw image data.
 
-## Convolutional Neural Networks
+<br/>
+<br/>
+<br/>
 
+![cnn](https://github.com/user-attachments/assets/225e4863-cf83-4338-aa3e-cd0f57a7bf53)
 
-A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). We can look at features such as crown shape and leaf architecture to help us identify a tree. For a computer, however, this is very challenging. 
-
-Traditional image analysis approaches such as looking at color values of individual pixels or grouping adjacent pixels based on similar values (i.e., objects), will both likely to fail at the task of identifying trees in high-resolution images. 
 
 Please watch these VERY useful videos to understand how Convolutional Neural Networks operate:
 
@@ -233,7 +241,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <br/>
 <br/>
 
-![cnn](https://github.com/user-attachments/assets/225e4863-cf83-4338-aa3e-cd0f57a7bf53)
+
 
 
 
