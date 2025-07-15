@@ -313,8 +313,9 @@ Most all of the tools for machine learning are open and free to use.
 
 <img width="600" alt="Screenshot 2025-06-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/9681bc34-23ec-460c-a8f3-4bb09da3a7e2" />
 
+## General Machine Learning Workflow
 
-
+<img width="800" alt="ml_workflow" src="https://github.com/user-attachments/assets/aadf509d-5a55-4f6b-b17e-90c874af3f0d" />
 
 
 
@@ -341,7 +342,7 @@ Machine learning models are often compared to LEGO because they are built from m
 
 
 
-<img width="800" alt="ml_workflow" src="https://github.com/user-attachments/assets/aadf509d-5a55-4f6b-b17e-90c874af3f0d" />
+
 
 
 <br/>
