@@ -346,9 +346,12 @@ A pretrained vision model is a neural network that has already been trained on a
 
 <br/>
 <br/>
+
 ### Zero-Shot Prediction
 Zero-shot prediction is the ability of a model to make accurate predictions on tasks or data it has never seen during training, using knowledge learned from other tasks.
 
+<br/>
+<br/>
 
 ### Fine-tuning
 Fine-tuning is the process of taking a pretrained model and continuing its training on a new, typically smaller dataset to adapt it to a specific task.
