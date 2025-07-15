@@ -300,9 +300,18 @@ Great Videos for Learning CNNs:
 <br/>
 <br/>
 
-## Vision Transformer
+## Vision Transformer (ViT)
 
-https://www.youtube.com/shorts/qPUYBX0C6ic
+Vision Transformers (ViTs) are another type of machine learning model used to understand images, but they work differently than CNNs. Instead of scanning the image in small patches like CNNs, ViTs divide the image into larger blocks or "patches" and look at all of them at once. They use a method called attention to figure out which parts of the image are most important for the task—whether it's identifying a face or spotting a stop sign. This means ViTs are especially good at understanding relationships between distant parts of an image, something CNNs can struggle with. While CNNs build up an understanding layer by layer from local patterns, ViTs take a more global view from the start.
+
+<br/>
+<br/>
+<br/>
+
+[Vision transformer short](https://www.youtube.com/shorts/qPUYBX0C6ic)
+
+[Vision transformer explainer](https://www.youtube.com/watch?v=vJF3TBI8esQ)
+
 
 <br/>
 <br/>
@@ -333,7 +342,7 @@ https://www.youtube.com/shorts/qPUYBX0C6ic
 
 
 
-### Foundational Datasets (non-Earth Observation)
+## Foundational Datasets (non-Earth Observation)
 
 #### COCO Dataset 
 * 330k images (majority are labeled)
