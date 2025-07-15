@@ -173,6 +173,31 @@ https://app.mundi.ai/
 
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+<a href="https://www.youtube.com/watch?v=1y5y9yklj2U">
+  <img width="700" alt="waldo_drone" src="https://github.com/user-attachments/assets/5b30aeab-19ad-426d-afd5-cbd76a075a34" />
+</a>
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+<a href="https://www.youtube.com/watch?v=n8oDldsIjlM">
+  <img width="700" alt="waldo_drone" src="https://github.com/user-attachments/assets/d6486c03-d299-4c42-8cbf-42fc109f63a9" />
+</a>
+
+<br/>
+<br/>
+<br/>
+<br/>
+
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
 
@@ -234,18 +259,7 @@ https://www.youtube.com/shorts/qPUYBX0C6ic
 <br/>
 
 
-<a href="https://www.youtube.com/watch?v=1y5y9yklj2U">
-  <img width="700" alt="waldo_drone" src="https://github.com/user-attachments/assets/5b30aeab-19ad-426d-afd5-cbd76a075a34" />
-</a>
 
-<br/>
-<br/>
-<br/>
-<br/>
-
-<a href="https://www.youtube.com/watch?v=n8oDldsIjlM">
-  <img width="700" alt="waldo_drone" src="https://github.com/user-attachments/assets/d6486c03-d299-4c42-8cbf-42fc109f63a9" />
-</a>
 
 
 <img width="800" alt="ml_workflow" src="https://github.com/user-attachments/assets/aadf509d-5a55-4f6b-b17e-90c874af3f0d" />
