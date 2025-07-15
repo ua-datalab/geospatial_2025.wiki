@@ -446,18 +446,11 @@ Fine-tuning is the process of taking a pretrained model and continuing its train
 <br/>
 
 
-# Topic 3. Merging of Computer Vision and LLMs
-
-## Text Prompt Image Analysis
-
-[Grounding Dino]
-
-
-
+# Topic 3. Vision Language Models
 
 
 ### Geonadir
-<img width="800" alt="geonadir_logo" src="https://github.com/user-attachments/assets/b6b5c9f4-25ef-461d-897e-4ab11c702c0f" />
+<img width="300" alt="geonadir_logo" src="https://github.com/user-attachments/assets/b6b5c9f4-25ef-461d-897e-4ab11c702c0f" />
 
 
 
