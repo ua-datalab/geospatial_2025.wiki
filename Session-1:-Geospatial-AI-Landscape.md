@@ -387,13 +387,11 @@ Huge datasets and pretrained models that are meant to make it easier/faster to d
 * You can add a variety of different prediction heads for several tasks
 
 <br/>
-<br/>
 
 
 [Clay](https://clay-foundation.github.io/model/index.html#)
 
-
-
+<br/>
 
 IBMs [TerraMind](https://github.com/IBM/terramind)
 
