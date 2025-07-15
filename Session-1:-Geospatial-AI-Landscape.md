@@ -416,31 +416,15 @@ Fine-tuning is the process of taking a pretrained model and continuing its train
 
 
 
-
-
+<br/>
+<br/>
+<br/>
+<br/
 
 <br/>
 <br/>
 <br/>
 <br/>
-
-
-
-
-
-
-
-
-<br/>
-<br/>
-<br/>
-<br/>
-
-
-
-
-
-
 
 <br/>
 <br/>
@@ -448,18 +432,29 @@ Fine-tuning is the process of taking a pretrained model and continuing its train
 
 # Topic 3. Vision Language Models
 
+## OpenAIs o3
 
-### Geonadir
+
+## Geonadir
 
 [Geonadir](https://geonadir.com) has an implementation of Segment Anything + [Ground Dino](https://huggingface.co/docs/transformers/en/model_doc/grounding-dino)
 
 <img width="750" alt="geonadir_dino" src="https://github.com/user-attachments/assets/20853484-ea93-485a-87cd-d3c27548bc20" />
 
+<br/>
+<br/>
 
-### SamGeo
+## SamGeo
 The python library [SamGeo](https://samgeo.gishub.org/examples/swimming_pools/) has an implementation of segment anything + Grounding Dino 
 
 <img src="https://i.imgur.com/4Q2qpMA.gif" width=600>
 
+<br/>
+<br/>
+
+[RemoteCLIP](https://github.com/ChenDelong1999/RemoteCLIP) - A vision language foundation model for remote sensing
+
+<br/>
+<br/>
 
 <img width="150" alt="high_autonomy" src="https://github.com/user-attachments/assets/b76ff8ba-7a70-4289-b7e3-9cd717489413" />
