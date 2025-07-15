@@ -307,6 +307,12 @@ Vision Transformers (ViTs) are another type of machine learning model used to un
 
 ## The Open Machine Learning Ecosystem
 
+Yes, CNNs and Vision transformers are quite complex to understand. But you don't need to understand how an engine works to effectively drive a car!
+
+Yes, ML models often require a lot of training data. But pretrained models trained on millions of images already exist. We can build on top of them! 
+
+
+
 Most all of the tools for machine learning are open and free to use. 
 
 
