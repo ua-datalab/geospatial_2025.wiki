@@ -379,7 +379,7 @@ Huge datasets and pretrained models that are meant to make it easier/faster to d
 
 <br/>
 
-
+[MMEarth](https://vishalned.github.io/mmearth/)
 
 <br/>
 <br/>
