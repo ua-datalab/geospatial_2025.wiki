@@ -436,6 +436,8 @@ Fine-tuning is the process of taking a pretrained model and continuing its train
 ## TerraMind 1.0
 IBMs [TerraMind](https://github.com/IBM/terramind)
 
+## AlphaEarth
+
 ## Geonadir
 
 [Geonadir](https://geonadir.com) has an implementation of Segment Anything + [Ground Dino](https://huggingface.co/docs/transformers/en/model_doc/grounding-dino)
