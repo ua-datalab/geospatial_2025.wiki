@@ -1,4 +1,3 @@
-# The GeoAI Landscape - July 2025
 **Artificial Intelligence is reshaping our interaction with geographic data.** This workshop session aims to give a broad overview of recent developments in GeoAI. For organizational sake, the content will partitioned into a few topics. 
 
 
