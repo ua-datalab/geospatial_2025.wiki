@@ -287,8 +287,6 @@ Great Videos for Learning CNNs:
 Vision Transformers (ViTs) are another type of machine learning model used to understand images, but they work differently than CNNs. Instead of scanning the image in small patches like CNNs, ViTs divide the image into larger blocks or "patches" and look at all of them at once. They use a method called attention to figure out which parts of the image are most important for the task—whether it's identifying a face or spotting a stop sign. This means ViTs are especially good at understanding relationships between distant parts of an image, something CNNs can struggle with. While CNNs build up an understanding layer by layer from local patterns, ViTs take a more global view from the start.
 
 <br/>
-<br/>
-<br/>
 
 [Vision transformer short](https://www.youtube.com/shorts/qPUYBX0C6ic)
 
@@ -297,19 +295,27 @@ Vision Transformers (ViTs) are another type of machine learning model used to un
 
 <br/>
 <br/>
-<br/>
-<br/>
 
+Yes, CNNs and Vision transformers are quite complex to understand. But you don't need to understand how an engine works to effectively drive a car!
+
+<br/>
+<br/>
+<br/>
+<br/>
 
 ## The Open Machine Learning Ecosystem
 
-Yes, CNNs and Vision transformers are quite complex to understand. But you don't need to understand how an engine works to effectively drive a car!
+Most all of the tools for machine learning are open and free to use. 
+
+
+
+
 
 Yes, ML models often require a lot of training data. But pretrained models trained on millions of images already exist. We can build on top of them! 
 
 
 
-Most all of the tools for machine learning are open and free to use. 
+
 
 
 
