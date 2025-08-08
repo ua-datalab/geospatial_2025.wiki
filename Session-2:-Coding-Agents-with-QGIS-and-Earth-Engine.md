@@ -7,6 +7,13 @@ To participate in this hands-on session, each attendee needs to have their own c
 Before the session begins, each attendee will need to have a recent version of QGIS installed on their machine. Additionally, you will need to set up the MCP server and install a QGIS plugin. Full instructions are [here](https://github.com/jjsantos01/qgis_mcp). 
 
 
-
+### Google Earth Engine
 To have a play with agentic EE, check out this demo jupyter notebook
 [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jeffgillan/earthengine-community/blob/master/experimental/functionsmith/ee_companion.ipynb). 
+
+
+For the demo to work, the user needs to have **1.** an [Earth Engine Project ID](https://code.earthengine.google.com/register), and **2.** a [Gemini API Key](https://ai.google.dev/gemini-api/docs/api-key). Both of these items are free to obtain. 
+
+These two items needs to be saved as [Colab Secrets](https://colab.sandbox.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Authentication.ipynb)
+
+<img src="https://github.com/jeffgillan/earthengine-community/blob/master/experimental/functionsmith/colab_secrets.png" width=400>
