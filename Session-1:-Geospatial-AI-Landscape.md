@@ -368,7 +368,7 @@ Huge datasets and pretrained models that are meant to make it easier/faster to d
 
 [Clay](https://clay-foundation.github.io/model/index.html#)
 * All-in-one foundation model trained on Landsat 8 & 9, Sentinel 1 & 2, NAIP, LINZ, and MODIS
-
+* Self-supervise (no labels needed)
 
 <br/>
 
