@@ -311,7 +311,9 @@ Many of the tools for machine learning are open and free to use.
 <br/>
 <br/>
 <br/>
+
 ## Machine Learning Model are like Legos!
+
 Machine learning models are often compared to LEGO because they are built from modular components that can be assembled and customized for different tasks. The foundation or "base" model, like a LEGO platform, provides a solid starting point, and specialized parts like prediction heads can be attached to serve specific functions. This modularity makes it easy to reuse pre-trained models and adapt them to new problems by simply swapping or fine-tuning certain pieces, rather than building from scratch each time.
 
 <br/>
