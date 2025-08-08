@@ -2,13 +2,13 @@
 
 
 _**Topics**_
-* Large Language Models (LLMs) 
+1. Large Language Models (LLMs) 
 
-* Imagery Analysis
+2. Imagery Analysis
 
-* Merging of Computer Vision and LLMs
+3. Merging of Computer Vision and LLMs
 
-* What's Next?
+
 
 
 
@@ -22,7 +22,7 @@ _**Topics**_
 
 Large language model (LLM) chatbots have fundamentally changed how we humans are going to interact with computer going forward, this includes working with geospatial data. Trained on internet-scale information, they contain a vast depth and breadth of geographic knowledge. 
 
-Current LLMs include OpenAI's ChatGPT, Athropic's Claude, Google's Gemini, Meta's Llama, Deepseek. 
+Current LLMs include OpenAI's ChatGPT, Athropic's Claude, Google's Gemini, Meta's Llama, XAI's Grok, and Deepseek 
 
 <br/>
 
