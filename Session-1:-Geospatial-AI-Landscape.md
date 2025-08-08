@@ -75,7 +75,7 @@ To expand their knowledge, AI Chatbots can be given information sources such as 
 * [NotebookLM](https://notebooklm.google.com/) for information retrieval in documents 
 * [Natural Language Query of SpatioTemporal Asset Catalog(STAC)](https://github.com/developmentseed/stac-semantic-search)
 
-* [Integrate AI coding into Rstudio](https://posit.co/blog/ai-assisted-ai-posit-snowflake-cortex/)
+* Several of the AI chatbots have **Deep Research** capabilities that will spend several minutes crawling the web and researching any topic of your choice. 
 
 
 <br/>
