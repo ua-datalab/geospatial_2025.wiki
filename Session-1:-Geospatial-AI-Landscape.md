@@ -358,7 +358,7 @@ Huge datasets and pretrained models that are meant to make it easier/faster to d
 
 
 [SatlasPretrain Models](https://github.com/allenai/satlaspretrain_models) 
-* Foundation models from Sentinel2, Landsat 8/9, and NAIP imagery
+* Individual Foundation models from Sentinel2, Landsat 8/9, and NAIP imagery
 * Transformer and CNN backbones
 * 307M labels
 * You can add a variety of different prediction heads for several tasks
@@ -367,6 +367,8 @@ Huge datasets and pretrained models that are meant to make it easier/faster to d
 
 
 [Clay](https://clay-foundation.github.io/model/index.html#)
+* All-in-one foundation model trained on Landsat 8 & 9, Sentinel 1 & 2, NAIP, LINZ, and MODIS
+
 
 <br/>
 
