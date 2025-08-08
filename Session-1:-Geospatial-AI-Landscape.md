@@ -150,7 +150,9 @@ Earth Engine is experimenting with Coding Agents that empower you to perform all
 <br/>
 <br/>
 
-### Mundi - AI First GIS
+### AI Native GIS
+
+#### Mundi
 
 <img width="700" alt="mundi" src="https://github.com/user-attachments/assets/a690f70b-a62c-417d-9085-f6bb117db9d0" />
 
