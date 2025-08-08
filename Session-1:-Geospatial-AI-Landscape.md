@@ -328,9 +328,10 @@ Machine learning models are often compared to LEGO because they are built from m
 <br/>
 <br/>
 
-## Foundational Datasets (non-Earth Observation)
+## Foundational Datasets 
 
 Yes, ML models often require a lot of training data. But pretrained models trained on millions of images already exist. We can build on top of them! 
+
 
 #### COCO Dataset 
 * 330k images (majority are labeled)
