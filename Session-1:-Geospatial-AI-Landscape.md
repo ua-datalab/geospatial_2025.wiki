@@ -161,6 +161,7 @@ https://app.mundi.ai/
 <br/>
 
 #### Klarety AI
+https://klarety.ai/
 
 <br/>
 <br/>
