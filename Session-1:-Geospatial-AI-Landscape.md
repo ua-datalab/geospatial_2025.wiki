@@ -264,12 +264,6 @@ A convolutional neural network (CNN) is a type of machine learning model that ca
 <br/>
 <br/>
 
-![cnn](https://github.com/user-attachments/assets/225e4863-cf83-4338-aa3e-cd0f57a7bf53)
-
-<br/>
-<br/>
-<br/>
-<br/>
 
 
 Great Videos for Learning CNNs:
