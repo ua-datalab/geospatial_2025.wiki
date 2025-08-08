@@ -317,7 +317,8 @@ Machine learning models are often compared to LEGO because they are built from m
 <br/>
 <br/>
 
-<img width="500"  alt="backbone_neck_head" src="https://github.com/user-attachments/assets/008bc93f-6823-469e-ad69-e79baab3a047" />
+<img width="494" height="280" alt="lego_blocks_ml" src="https://github.com/user-attachments/assets/dfa5b65d-1d4c-40c0-86a8-cb695e5f8da3" />
+
 
 
 <br/>
