@@ -159,6 +159,10 @@ Earth Engine is experimenting with Coding Agents that empower you to perform all
 https://app.mundi.ai/
 
 <br/>
+
+#### Klarety AI
+
+<br/>
 <br/>
 <br/>
 <br/>
