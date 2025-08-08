@@ -373,6 +373,13 @@ Huge datasets and pretrained models that are meant to make it easier/faster to d
 <br/>
 
 [MMEarth](https://vishalned.github.io/mmearth/)
+* Combines many views of Earth into one model – MMEarth learns from a mix of satellite images, radar scans, elevation maps, climate data, and more, giving it a richer understanding of our planet.
+
+* Learns patterns without needing labels – Instead of relying on costly human-made maps, it teaches itself from massive amounts of raw data, making it useful anywhere on Earth.
+
+* Boosts accuracy for many Earth-monitoring tasks – The model can be adapted to track changes in land, map vegetation, or detect flooding with less training data than traditional methods.
+
+
 
 <br/>
 <br/>
