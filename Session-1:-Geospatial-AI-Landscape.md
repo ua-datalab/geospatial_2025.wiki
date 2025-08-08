@@ -43,12 +43,12 @@ In the simplest modality, we ask the AI questions (prompting) and receive a resp
 * They know the distance between Phoenix and Tucson is ~110 miles
 * They know the coordinates of Tucson (lat: 32.2226° N, lon: -110.9747° W)
 * They know a lot about concepts in GIS, spatial data, and remote sensing and thus are a great tutor to understand most topics in geospatial  
-* They know a lot about software tools (e.g., ArgGIS Pro, QGIS) and can give you advice and tutorials to accomplish many tasks 
+* They know a lot about software tools (e.g., ArgGIS Pro, QGIS, GDAL, etc) and can give you advice and tutorials to accomplish many tasks 
 
 <br/>
 
 ### AI chatbots can write functional code for geospatial data analysis 
-* They can generate code in languages like Python, R, and javascript
+* They can generate code in languages like Python, R, javascript, and shell 
 * Users copy the code and paste into scripts to run 
 * Lowers barrier of entry for users to do custom workflows and analysis
 * Empowers analysts to do more sophisticated analysis quicker
@@ -64,8 +64,9 @@ In the simplest modality, we ask the AI questions (prompting) and receive a resp
 
 <br/>
 <br/>
+<br/>
 
-### Information Retrieval
+### Chatbot Information Retrieval
 
 To expand their knowledge, AI Chatbots can be given information sources such as the internet, data APIs, and documents.
 
