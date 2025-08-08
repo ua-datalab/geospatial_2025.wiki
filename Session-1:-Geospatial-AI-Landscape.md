@@ -217,7 +217,9 @@ https://klarety.ai/
 <br/>
 <br/>
 
-## Convolutional Neural Networks (CNNs)
+## AI Image Analysis Methods
+
+### Convolutional Neural Networks (CNNs)
 
 
 A convolutional neural network (CNN) is a type of machine learning model that can be trained to recognize patterns in imagery that is somewhat analogous to how humans understand images. They work by scanning an image in small sections and looking for simple visual features like edges, corners, or colors. As the model processes more layers, it combines these simple features to detect more complex shapes, like eyes, wheels, or entire objects. This layered approach helps the network understand what is in the image without being told exactly what to look for. Over time, the CNN learns which features are most useful for identifying different objects, allowing it to make accurate predictions from raw image data.
@@ -272,12 +274,10 @@ Great Videos for Learning CNNs:
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
 
 
 
-## Vision Transformer (ViT)
+### Vision Transformer (ViT)
 
 Vision Transformers (ViTs) are another type of machine learning model used to understand images, but they work differently than CNNs. Instead of scanning the image in small patches like CNNs, ViTs divide the image into larger blocks or "patches" and look at all of them at once. They use a method called attention to figure out which parts of the image are most important for the task—whether it's identifying a face or spotting a stop sign. This means ViTs are especially good at understanding relationships between distant parts of an image, something CNNs can struggle with. While CNNs build up an understanding layer by layer from local patterns, ViTs take a more global view from the start.
 
