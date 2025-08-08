@@ -174,7 +174,7 @@ https://klarety.ai/
 <br/>
 <br/>
 
-# Topic 2. Image Analysis
+# Topic 2. Geospatial Image Analysis
 
 <img width="1006" alt="Screenshot 2025-06-29 at 1 40 35 PM" src="https://github.com/user-attachments/assets/637fc630-23bf-4004-b3a7-aec10cc6a60b" />
 
@@ -257,9 +257,6 @@ A convolutional neural network (CNN) is a type of machine learning model that ca
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-
 
 Great Videos for Learning CNNs:
 
@@ -271,8 +268,6 @@ Great Videos for Learning CNNs:
 
 * [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology
 
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
@@ -305,16 +300,7 @@ Yes, CNNs and Vision transformers are quite complex to understand. But you don't
 
 ## The Open Machine Learning Ecosystem
 
-Most all of the tools for machine learning are open and free to use. 
-
-
-
-
-
-Yes, ML models often require a lot of training data. But pretrained models trained on millions of images already exist. We can build on top of them! 
-
-
-
+Many of the tools for machine learning are open and free to use. 
 
 
 
@@ -340,6 +326,8 @@ Machine learning models are often compared to LEGO because they are built from m
 <br/>
 
 ## Foundational Datasets (non-Earth Observation)
+
+Yes, ML models often require a lot of training data. But pretrained models trained on millions of images already exist. We can build on top of them! 
 
 #### COCO Dataset 
 * 330k images (majority are labeled)
